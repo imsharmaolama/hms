@@ -1,0 +1,7 @@
+# Block direct web access to application internals when the project root is
+# served by Apache. Ideally, point your virtual host DocumentRoot at /public.
+<FilesMatch "\.(env|sql|md)$">
+    Require all denied
+</FilesMatch>
+
+RedirectMatch 403 ^/(config|app|sql|bin)/.*$

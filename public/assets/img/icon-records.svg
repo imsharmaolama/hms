@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="rBase" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c4b5fd"/><stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <radialGradient id="rGloss" cx="0.5" cy="0.18" r="0.7">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="rShadow" x="-30%" y="-20%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#7c3aed" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <g filter="url(#rShadow)">
+    <rect x="14" y="12" width="100" height="100" rx="30" fill="url(#rBase)"/>
+    <rect x="14" y="12" width="100" height="100" rx="30" fill="url(#rGloss)"/>
+  </g>
+  <rect x="36" y="30" width="56" height="68" rx="9" fill="#ffffff"/>
+  <rect x="52" y="24" width="24" height="13" rx="5" fill="#3b0764"/>
+  <path d="M46 64h8l4-9 6 18 4-9h12" fill="none" stroke="#7c3aed" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="46" y="80" width="36" height="5" rx="2.5" fill="#ddd6fe"/>
+</svg>
